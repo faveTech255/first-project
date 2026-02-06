@@ -1,0 +1,228 @@
+
+body{
+    /* background-color: grey; */
+    margin: 0px;
+    /* overflow: hidden; */
+}
+.top{
+    margin: 0px !important;
+    position: sticky;
+    top: 0px;
+    background: red;
+    padding: 0px;
+}
+.color{
+    background: skyblue;
+    /* margin-bottom: 30px; */
+}
+.logo{
+    background: black;
+    width: fit-content !important; 
+    margin-right: 40px;
+}
+.dia{
+    width: 100px;
+    /* background: red; */
+}
+.padd{
+    gap: 30px;
+}
+.rink{
+    color: black;
+    font-size: 20px;
+}
+.drop{
+    background: darkblue;
+    color: white;
+}
+.drop a{
+    color: white;
+}
+.sideways{
+    display: flex;
+    flex-direction: row;
+    padding: 40px 50px;
+    background: skyblue;
+    align-items: center;
+}
+.side{
+    /* padding-left: 50px; */
+}
+.sideb{
+    padding: 16px 30px;
+    background: black;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+}
+.left>h1{
+    font-size: 50px;
+    /* width: 95%; */
+    margin: 0px;
+}
+.left>p{
+    margin-top: 40px;
+    font-size: 30px;
+    width: 500px;
+}
+.second{
+    /* background-color: white; */
+    text-align: center;
+    margin-top: 70px;
+}
+.second h4{
+    font-size: 40px;
+}
+.moves{
+    width: 50%;
+    font-size: 20px;
+    color: black;
+    margin: 0px auto;
+    padding-bottom: 80px;
+}
+.threetimes{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 30px;
+    margin: 0px 50px;
+    padding-bottom: 95px;
+
+}
+.reed{
+    text-align: center;
+     border-radius: 10px;
+    background: lightgrey;
+    padding: 20px;
+    color: black;
+    width: 59%;
+}
+.reed>p{
+    /* font-size: 20px; */
+    color: black;
+}
+.pro{
+    /* text-align: center; */
+    width: 45%;
+    margin: 0px auto;
+    margin-bottom: 50px;
+}
+.cult{
+    /* width: 100%; */
+    font-size: 20px;
+    margin: 0px auto;
+}
+.large{
+    width: 90%;
+    margin: 0px auto;
+    /* padding: 0px 90px; */
+}
+.vicious{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    scrollbar-width: none;
+    overflow: hidden;
+    justify-content: center;
+    /* margin-bottom: 50px; */
+    /* padding-bottom: 40px; */
+}
+.ini{
+    display: flex;
+    flex-direction: row;
+    /* gap: 30px; */
+    scrollbar-width: none;
+    justify-content: space-around;
+    /* padding-top: 60px; */
+    padding-bottom: 20px;
+}
+.noble{
+    width: 30%;
+    /* text-align: left; */
+    display: flex;
+    flex-direction: row;
+    /* background: blue; */
+    gap: 20px;
+}
+.noble h1{
+    margin: 0px;
+    padding: 0px;
+}
+.noble p{
+    font-size: 25px;
+    margin: 0px;
+}
+.noble i{
+    /* margin-top: 5px ; */
+    background: #b1b1b1;
+    font-size: 30px;
+    border-radius: 5px;
+    padding: 3px;
+}
+.sele{
+    /* text-align: left; */
+}
+.sid{
+    display: flex;
+    flex-direction: row;
+    /* padding: 0px 40px; */
+    gap: 80px;
+    padding-bottom: 40px;
+    background-color: skyblue;
+    margin-top: 60px;
+}
+.heft{
+    font-size: 25px;
+}
+.heft>h4{
+    width: 35%;
+}
+.heft>p{
+    width: 90%;
+}
+.heft>button{
+    padding: 16px 30px;
+    background: black;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+}
+.mid{
+   /* text-align: center; */
+    margin-top: 50px;
+    width: 30%;
+    margin: 0px auto;
+}
+.hoves{
+    width: 100%;
+    font-size: 20px;
+    /* color: black; */
+    /* margin: 0px auto; */
+    /* padding-bottom: 80px; */
+}
+.img{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 20px;
+    scrollbar-width: none;
+   
+}
+.loyal{
+    /* width: 30%; */
+    display: flex;
+    flex-direction: row;
+    /* padding: 5px 40px; */
+    gap: 20px;
+}
+.lefty{
+    padding: 0px;
+    
+}
+@media screen and (max-width: 768px){
+    nav-item{
+        display: none;
+    }
+    
+}
